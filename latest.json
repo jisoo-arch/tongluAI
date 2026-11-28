@@ -1,8 +1,8 @@
 {
-  "version": "0.33.1",
-  "pub_date": "2026-11-28T11:55:54Z",
-  "size": 17149400,
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.1/TongluAI-Setup.exe",
-  "sha256": "600B25AB0A3A94D8D001EF46AB2BB371AE30596A8C74232415DE074678C620A9",
-  "notes": "下载提速：安装包改 4 段并行下载（国内镜像优先），加 SHA256 校验；设置页「关于与更新」可一键检查、下载并安装。"
+  "notes": "修复自动更新重启时弹「Failed to load Python DLL」：安装脚本先结束旧进程、装完多等几秒再启动；批处理自删不再弹「找不到批处理文件」。",
+  "sha256": "C7B0A7E1BB1BF6D7F688444DF94146D39D8A9386F74D1459F5514E3AE56D266F",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.2/TongluAI-Setup.exe",
+  "version": "0.33.2",
+  "size": 17148832,
+  "pub_date": "2026-11-28T12:03:50Z"
 }
