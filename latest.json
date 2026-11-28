@@ -1,8 +1,8 @@
 {
-  "version": "0.36.0",
-  "sha256": "B89A369C883D52C5891DB64C82A1395CAEE8496D70D401C92F6859EFB7C72D85",
-  "notes": "v0.36.0：设置弹窗新增「关闭程序时」选项，可选「缩小至任务栏」或「退出程序」。选「缩小至任务栏」时点关闭只最小化、程序继续运行；选「退出程序」时点关闭会彻底结束进程和托盘，不留后台残留。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.36.0/TongluAI-Setup.exe",
-  "size": 17151040,
-  "pub_date": "2026-11-28T14:41:05Z"
+  "version": "0.36.2",
+  "sha256": "4088609C2F1ADE3BB5EFE40E55E7DB9E7BA954878226AF425107E4ED12C77112",
+  "notes": "v0.36.2：关闭程序选项移到设置第四个区域「关于与更新」，改为两个勾选选项（缩小至任务栏 / 退出程序）；「保存设置」按钮移到整个设置区右下角。关闭行为严格按所选执行。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.36.2/TongluAI-Setup.exe",
+  "size": 17148704,
+  "pub_date": "2026-11-28T14:59:03Z"
 }
