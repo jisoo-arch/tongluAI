@@ -1,8 +1,8 @@
 {
-  "notes": "修复自动更新重启时弹「Failed to load Python DLL」：安装脚本先结束旧进程、装完多等几秒再启动；批处理自删不再弹「找不到批处理文件」。",
-  "sha256": "C7B0A7E1BB1BF6D7F688444DF94146D39D8A9386F74D1459F5514E3AE56D266F",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.2/TongluAI-Setup.exe",
-  "version": "0.33.2",
-  "size": 17148832,
-  "pub_date": "2026-11-28T12:03:50Z"
+  "sha256": "6B3153798608FD01696772A14E31E2B7B233F95320846931890A5D96AF1CC309",
+  "notes": "更稳的检查更新：清单同时问 CDN 和 GitHub，取版本更高的那份，CDN 缓存旧了也不会漏更新。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.3/TongluAI-Setup.exe",
+  "pub_date": "2026-11-28T12:07:04Z",
+  "version": "0.33.3",
+  "size": 17147504
 }
