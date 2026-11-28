@@ -1,7 +1,8 @@
 {
-  "version": "0.33.0",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.0/TongluAI-Setup.exe",
-  "size": 17144528,
-  "sha256": "021929c930ed34b0c5017379006d21e85c5a9919decaec531b47dbf0c650dae3",
-  "notes": "安装版首发：装到 E:\\同路AI（专属文件夹），桌面和开始菜单都有快捷方式；设置页新增「关于与更新」，能检查、下载、装新版本；数据跟着程序放在 data 文件夹，升级不丢账号和记录。"
+  "version": "0.33.1",
+  "pub_date": "2026-11-28T11:55:54Z",
+  "size": 17149400,
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.1/TongluAI-Setup.exe",
+  "sha256": "600B25AB0A3A94D8D001EF46AB2BB371AE30596A8C74232415DE074678C620A9",
+  "notes": "下载提速：安装包改 4 段并行下载（国内镜像优先），加 SHA256 校验；设置页「关于与更新」可一键检查、下载并安装。"
 }
