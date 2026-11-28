@@ -1,8 +1,8 @@
 {
-  "sha256": "6B3153798608FD01696772A14E31E2B7B233F95320846931890A5D96AF1CC309",
-  "notes": "更稳的检查更新：清单同时问 CDN 和 GitHub，取版本更高的那份，CDN 缓存旧了也不会漏更新。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.33.3/TongluAI-Setup.exe",
-  "pub_date": "2026-11-28T12:07:04Z",
-  "version": "0.33.3",
-  "size": 17147504
+  "version": "0.36.0",
+  "sha256": "B89A369C883D52C5891DB64C82A1395CAEE8496D70D401C92F6859EFB7C72D85",
+  "notes": "v0.36.0：设置弹窗新增「关闭程序时」选项，可选「缩小至任务栏」或「退出程序」。选「缩小至任务栏」时点关闭只最小化、程序继续运行；选「退出程序」时点关闭会彻底结束进程和托盘，不留后台残留。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.36.0/TongluAI-Setup.exe",
+  "size": 17151040,
+  "pub_date": "2026-11-28T14:41:05Z"
 }
