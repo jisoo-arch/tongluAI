@@ -1,8 +1,8 @@
 {
-  "version": "0.38.3",
-  "sha256": "abae09c0eaa107bbc5d00072b6bc5f958452e5836586b56aac8873147f0a931d",
-  "notes": "v0.38.3：修复更新下载长时间停在 0.0MB / 0%。清单已有安装包大小时直接按大小开 4 路下载，不再先等可能不回包的 HEAD；进度按清单大小显示百分比，未拿到总大小时显示已下载量。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.38.3/TongluAI-Setup.exe",
-  "size": 17152936,
-  "pub_date": "2026-11-29T15:37:46Z"
+  "version": "0.39.0",
+  "sha256": "d0da8e015411029008fd224f61dce6ab548c9449aba012962cdd0bd97a928479",
+  "notes": "v0.39.0：更新改为后台下载，不再用遮罩打断使用。启动检查到新版本后只在后台下载，下载完成且签名校验通过后才弹独立提示，由用户选择「立即安装」或「稍后」；设置里的检查更新也走后台下载。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.39.0/TongluAI-Setup.exe",
+  "size": 17153232,
+  "pub_date": "2026-11-29T15:46:45Z"
 }
