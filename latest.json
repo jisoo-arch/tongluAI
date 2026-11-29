@@ -1,8 +1,8 @@
 {
-  "version": "0.38.2",
-  "sha256": "b99fe1f1d9c8b39c0bd239fca2a4478ce6e8e2ab28d19b13fd046fd6989ea942",
-  "notes": "v0.38.2：更新和卸载不再删除用户数据。安装脚本移除 data 目录的卸载删除项，覆盖升级后账号、登录状态、头像和记录原地保留；卸载也保留 data。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.38.2/TongluAI-Setup.exe",
-  "size": 17152448,
-  "pub_date": "2026-11-29T15:15:10Z"
+  "version": "0.38.3",
+  "sha256": "abae09c0eaa107bbc5d00072b6bc5f958452e5836586b56aac8873147f0a931d",
+  "notes": "v0.38.3：修复更新下载长时间停在 0.0MB / 0%。清单已有安装包大小时直接按大小开 4 路下载，不再先等可能不回包的 HEAD；进度按清单大小显示百分比，未拿到总大小时显示已下载量。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.38.3/TongluAI-Setup.exe",
+  "size": 17152936,
+  "pub_date": "2026-11-29T15:37:46Z"
 }
