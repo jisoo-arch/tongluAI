@@ -1,8 +1,8 @@
 {
-  "version": "0.38.0",
-  "sha256": "D1606173E8B4FA3ABDDD3FEA3B6254B2EE4462C009CC05489F67D3F30D1D7FF6",
-  "notes": "v0.38.0：启动自检发现新版本后，弹窗直接显示当前版本、新版本号和更新内容；可在弹窗直接点「更新」下载、校验签名并自动安装，也可点「取消」；更新后账号、记录、登录状态不变。设置里的「检查更新」保留给手动检查。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.38.0/TongluAI-Setup.exe",
-  "size": 17156552,
-  "pub_date": "2026-11-29T14:47:30Z"
+  "version": "0.38.2",
+  "sha256": "b99fe1f1d9c8b39c0bd239fca2a4478ce6e8e2ab28d19b13fd046fd6989ea942",
+  "notes": "v0.38.2：更新和卸载不再删除用户数据。安装脚本移除 data 目录的卸载删除项，覆盖升级后账号、登录状态、头像和记录原地保留；卸载也保留 data。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.38.2/TongluAI-Setup.exe",
+  "size": 17152448,
+  "pub_date": "2026-11-29T15:15:10Z"
 }
