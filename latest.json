@@ -1,8 +1,8 @@
 {
-  "version": "0.36.2",
-  "sha256": "4088609C2F1ADE3BB5EFE40E55E7DB9E7BA954878226AF425107E4ED12C77112",
-  "notes": "v0.36.2：关闭程序选项移到设置第四个区域「关于与更新」，改为两个勾选选项（缩小至任务栏 / 退出程序）；「保存设置」按钮移到整个设置区右下角。关闭行为严格按所选执行。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.36.2/TongluAI-Setup.exe",
-  "size": 17148704,
-  "pub_date": "2026-11-28T14:59:03Z"
+  "version": "0.36.4",
+  "sha256": "DB0D529ECF793B87E7DE233FD6A8D0E972B28BB64D616452D71E76E990625ABA",
+  "notes": "v0.36.4：修复扫码成功后账号卡一直“待认出 / 正在扫码验证…”；读昵称会逐个尝试同一账号的平台页面，小红书页面已报出昵称时先落库，启动失败留下的空待验证记录会自动收回。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.36.4/TongluAI-Setup.exe",
+  "size": 17154328,
+  "pub_date": "2026-11-29T14:16:28Z"
 }
