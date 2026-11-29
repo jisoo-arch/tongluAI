@@ -1,8 +1,8 @@
 {
-  "version": "0.39.0",
-  "sha256": "d0da8e015411029008fd224f61dce6ab548c9449aba012962cdd0bd97a928479",
-  "notes": "v0.39.0：更新改为后台下载，不再用遮罩打断使用。启动检查到新版本后只在后台下载，下载完成且签名校验通过后才弹独立提示，由用户选择「立即安装」或「稍后」；设置里的检查更新也走后台下载。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.39.0/TongluAI-Setup.exe",
-  "size": 17153232,
-  "pub_date": "2026-11-29T15:46:45Z"
+  "version": "0.39.2",
+  "sha256": "a125d2b11d8ca0ef45765e2466e79cd2c6c938cce23df41c4bb140ce05786d49",
+  "notes": "v0.39.2：①设置页「检查更新」点击后显示「检测中…」并禁用，状态行提示「正在检测新版本…」，检测结束自动恢复按钮，结果保留；②所有点击后出现的轻提示条从底部移到顶部导航栏下方，普通窗口距顶 72px、半窗 60px；③更新仍为后台下载，完成后才弹独立安装提示。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.39.2/TongluAI-Setup.exe",
+  "size": 17158616,
+  "pub_date": "2026-11-29T16:06:42Z"
 }
