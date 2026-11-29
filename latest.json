@@ -1,8 +1,8 @@
 {
-  "version": "0.36.4",
-  "sha256": "DB0D529ECF793B87E7DE233FD6A8D0E972B28BB64D616452D71E76E990625ABA",
-  "notes": "v0.36.4：修复扫码成功后账号卡一直“待认出 / 正在扫码验证…”；读昵称会逐个尝试同一账号的平台页面，小红书页面已报出昵称时先落库，启动失败留下的空待验证记录会自动收回。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.36.4/TongluAI-Setup.exe",
-  "size": 17154328,
-  "pub_date": "2026-11-29T14:16:28Z"
+  "version": "0.38.0",
+  "sha256": "D1606173E8B4FA3ABDDD3FEA3B6254B2EE4462C009CC05489F67D3F30D1D7FF6",
+  "notes": "v0.38.0：启动自检发现新版本后，弹窗直接显示当前版本、新版本号和更新内容；可在弹窗直接点「更新」下载、校验签名并自动安装，也可点「取消」；更新后账号、记录、登录状态不变。设置里的「检查更新」保留给手动检查。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.38.0/TongluAI-Setup.exe",
+  "size": 17156552,
+  "pub_date": "2026-11-29T14:47:30Z"
 }
