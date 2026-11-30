@@ -1,8 +1,8 @@
 {
-  "version": "0.39.2",
-  "sha256": "a125d2b11d8ca0ef45765e2466e79cd2c6c938cce23df41c4bb140ce05786d49",
-  "notes": "v0.39.2：①设置页「检查更新」点击后显示「检测中…」并禁用，状态行提示「正在检测新版本…」，检测结束自动恢复按钮，结果保留；②所有点击后出现的轻提示条从底部移到顶部导航栏下方，普通窗口距顶 72px、半窗 60px；③更新仍为后台下载，完成后才弹独立安装提示。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.39.2/TongluAI-Setup.exe",
-  "size": 17158616,
-  "pub_date": "2026-11-29T16:06:42Z"
+  "version": "0.42.0",
+  "sha256": "fade306ba27f5d0cb97a68def33d3f9759d3b2348eb67fcde01823660e77e6b3",
+  "notes": "v0.42.0：更新确认与下载进度按融投同款逻辑重做：启动自检或手动检测到新版先弹确认框，展示版本、更新内容和安装包大小，点取消不下载；点确定后打开 500×260 进度窗口并后台下载。下载完成自动校验签名、静默安装并重启；关闭进度窗不中断下载，设置里可重新打开。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.42.0/TongluAI-Setup.exe",
+  "size": 17164208,
+  "pub_date": "2026-11-30T11:04:21Z"
 }
