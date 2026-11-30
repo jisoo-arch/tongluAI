@@ -1,8 +1,8 @@
 {
-  "version": "0.43.0",
-  "sha256": "979b138858e7484a6212d2dc4fd65eedc194215be89a8e635ace62f49e67288e",
-  "notes": "v0.43.0：更新自检链路重做。启动自检发现新版本时，弹出独立的更新确认窗（默认居中，显示新版本号、当前版本、安装包大小和更新内容），由用户点「立即更新」或「取消」决定；窗口可拖标题栏移动、拖右边缘或右下角缩放（最小 460×320），与主窗口互不阻塞。修掉两个真问题：无边框窗口带 DWM 阴影时一改尺寸就会原生崩溃、更新窗早期空轮询导致确认面板显示不出来。",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.43.0/TongluAI-Setup.exe",
-  "size": 17203800,
-  "pub_date": "2026-11-30T14:25:16Z"
+  "version": "0.44.0",
+  "sha256": "f1d149f0907fae7707cadc17fd323de38d0a82e39eb7b6c41c2fe05e93d0cb8a",
+  "notes": "v0.44.0：左侧导航新增「养号」入口：图标、标题、副标题和交互都跟其他几项一致（点一下切页、地址栏 hash 跟着变、可直接用 #yh 打开），点进去是一页占位说明，暂时没有按钮、逻辑和数据处理。其余导航项与页面结构未动。",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.44.0/TongluAI-Setup.exe",
+  "size": 17205008,
+  "pub_date": "2026-11-30T14:46:21Z"
 }
