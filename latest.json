@@ -1,8 +1,8 @@
 {
-  "version": "0.51.11",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.11/TongluAI-Setup.exe",
-  "size": 16578000,
-  "sha256": "5967d7dc03cba397485b8b41a39b68cfbe39a4b79901b88f7d962092618773f3",
-  "notes": "v0.51.11：修复设置窗口点「检测更新」报 Assignment to constant variable 错误的问题。",
-  "pub_date": "2026-12-11T11:01:01Z"
+  "version": "0.51.12",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.12/TongluAI-Setup.exe",
+  "size": 16577616,
+  "sha256": "cca265c61f5ec6e3625021302bc898473e4201e98d10adab496ed67206496b92",
+  "notes": "v0.51.12：修复下载更新后无法拉起安装、启动不了新版的问题。",
+  "pub_date": "2026-12-11T11:15:14Z"
 }
