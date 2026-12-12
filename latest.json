@@ -1,8 +1,8 @@
 {
-  "version": "0.51.16",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.16/TongluAI-Setup.exe",
-  "size": 16589136,
-  "sha256": "dcf97331a6ae39226e2f3e6e57399181eeab80c4398caaa19f24322a2e5dbca0",
-  "notes": "v0.51.16：更新安装时的「正在安装更新」提示窗装完会自动关掉，不用再手动点确定；「正在启动新版」提示窗改成圆角，不再是硬边。",
-  "pub_date": "2026-12-12T02:35:00Z"
+  "version": "0.51.17",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.17/TongluAI-Setup.exe",
+  "size": 16596640,
+  "sha256": "0128de51bf2ecbfd1d1379a98a2f632783b958ca6430e801162579b26efe8435",
+  "notes": "v0.51.17：「正在启动新版，请稍候…」提示窗改成界面一出来就关（原来要等十几秒）；文字上下左右居中，弹窗改成与应用一致的暖白底、深色字、细边框，尺寸收紧到 340×60。",
+  "pub_date": "2026-12-12T03:01:00Z"
 }
