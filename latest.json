@@ -1,8 +1,8 @@
 {
-  "version": "0.51.13",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.13/TongluAI-Setup.exe",
-  "size": 16581392,
-  "sha256": "545880bcb439a598c76342399522e3bf766f9c964242ee755584c7c3d40b3555",
-  "notes": "v0.51.13：修复账号、话术选择弹窗被窗口遮住的问题，弹窗现在稳定显示在最上层；同时修掉弹窗边缘偶尔出现的红色块，界面更干净。",
-  "pub_date": "2026-12-12T01:17:02Z"
+  "version": "0.51.14",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.14/TongluAI-Setup.exe",
+  "size": 16591368,
+  "sha256": "7eb36a44e8bd1a968696e333a913a93ec20bde1bf904ed0746b7d1838c9d8249",
+  "notes": "v0.51.14：修复更新后新版已打开、但「正在启动新版，请稍候…」提示窗一直不消失的问题，界面就绪后提示会自动关掉。",
+  "pub_date": "2026-12-12T01:47:16Z"
 }
