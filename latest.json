@@ -1,8 +1,8 @@
 {
-  "version": "0.51.14",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.14/TongluAI-Setup.exe",
-  "size": 16591368,
-  "sha256": "7eb36a44e8bd1a968696e333a913a93ec20bde1bf904ed0746b7d1838c9d8249",
-  "notes": "v0.51.14：修复更新后新版已打开、但「正在启动新版，请稍候…」提示窗一直不消失的问题，界面就绪后提示会自动关掉。",
-  "pub_date": "2026-12-12T01:47:16Z"
+  "version": "0.51.15",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.15/TongluAI-Setup.exe",
+  "size": 16592240,
+  "sha256": "4f5e4189354defb7d827b20bcc6435922f718c7696aff6f791bdd79599f32d28",
+  "notes": "v0.51.15：修复自动获客开了多个账号后，点第二个账号出来的还是第一个账号窗口、切不过去的问题，现在点哪个号就显示哪个号的窗口。",
+  "pub_date": "2026-12-12T02:14:21Z"
 }
