@@ -1,8 +1,8 @@
 {
-  "version": "0.51.12",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.12/TongluAI-Setup.exe",
-  "size": 16577616,
-  "sha256": "cca265c61f5ec6e3625021302bc898473e4201e98d10adab496ed67206496b92",
-  "notes": "v0.51.12：修复下载更新后无法拉起安装、启动不了新版的问题。",
-  "pub_date": "2026-12-11T11:15:14Z"
+  "version": "0.51.13",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.13/TongluAI-Setup.exe",
+  "size": 16581392,
+  "sha256": "545880bcb439a598c76342399522e3bf766f9c964242ee755584c7c3d40b3555",
+  "notes": "v0.51.13：修复账号、话术选择弹窗被窗口遮住的问题，弹窗现在稳定显示在最上层；同时修掉弹窗边缘偶尔出现的红色块，界面更干净。",
+  "pub_date": "2026-12-12T01:17:02Z"
 }
