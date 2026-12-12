@@ -1,8 +1,8 @@
 {
-  "version": "0.51.17",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.17/TongluAI-Setup.exe",
-  "size": 16596640,
-  "sha256": "0128de51bf2ecbfd1d1379a98a2f632783b958ca6430e801162579b26efe8435",
-  "notes": "v0.51.17：「正在启动新版，请稍候…」提示窗改成界面一出来就关（原来要等十几秒）；文字上下左右居中，弹窗改成与应用一致的暖白底、深色字、细边框，尺寸收紧到 340×60。",
-  "pub_date": "2026-12-12T03:01:00Z"
+  "version": "0.51.20",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.51.20/TongluAI-Setup.exe",
+  "size": 16599288,
+  "sha256": "cf6aebbceef3dfda80ed7f867924d3d5f996a94f15460337c0856698134252dc",
+  "notes": "v0.51.20：养号跑完一轮后「平台登录」页的账号卡不再整块消失。以前账号状态接口偶尔算不出来，界面就把账号清空而且不再重试，看起来像账号全丢了（其实一个没少）；现在接口出错会自动用上一次的账号名单兜底，界面保留原样并悄悄重试。",
+  "pub_date": "2026-12-12T04:12:11Z"
 }
