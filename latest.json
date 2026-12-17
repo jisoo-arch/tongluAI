@@ -1,8 +1,8 @@
 {
-  "version": "0.57.5",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.57.5/TongluAI-Setup.exe",
-  "size": 16766808,
-  "sha256": "9ec0248a0929a75e5859f3ccea06547817151c7876ac99a07df60175d532f456",
-  "notes": "v0.57.5：候选池里头条专项那一行，收起时也有动效了——内容先往上淡出，高度再慢慢收回，播完才真正隐藏；出现时的样子跟上一版一样没变。",
-  "pub_date": "2026-12-17T06:34:41Z"
+  "version": "0.57.7",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.57.7/TongluAI-Setup.exe",
+  "size": 16770216,
+  "sha256": "68f3046a39a8a2e56f1dce2b458238c783dd2df64b6262ddcd8090fecb543567",
+  "notes": "v0.57.7：自动获客和养号在停止或换号时，会自动把当前账号窗口里的视频暂停，不再一直播同一条，不用再手动去点暂停；窗口保留，能看到停在哪一条。",
+  "pub_date": "2026-12-17T07:47:22Z"
 }
