@@ -1,8 +1,8 @@
 {
-  "version": "0.57.7",
-  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.57.7/TongluAI-Setup.exe",
-  "size": 16770216,
-  "sha256": "68f3046a39a8a2e56f1dce2b458238c783dd2df64b6262ddcd8090fecb543567",
-  "notes": "v0.57.7：自动获客和养号在停止或换号时，会自动把当前账号窗口里的视频暂停，不再一直播同一条，不用再手动去点暂停；窗口保留，能看到停在哪一条。",
-  "pub_date": "2026-12-17T07:47:22Z"
+  "version": "0.57.8",
+  "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.57.8/TongluAI-Setup.exe",
+  "size": 16765712,
+  "sha256": "3d6578512010bc0e4fc0752f4dab0984d37d58f1e111ae822dc368ccaa1caa6a",
+  "notes": "v0.57.8：修「关掉应用后账号浏览器还留在后台」的问题。之前点关闭时应用没真正退出，账号浏览器（静默、无头、打开的窗口）全部残留；现在退出时会彻底清干净。设置成「关闭时缩小到任务栏」的不受影响。",
+  "pub_date": "2026-12-17T08:57:43Z"
 }
