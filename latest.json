@@ -1,8 +1,8 @@
 {
   "version": "0.57.8",
   "url": "https://github.com/jisoo-arch/tongluAI/releases/download/v0.57.8/TongluAI-Setup.exe",
-  "size": 16765712,
-  "sha256": "3d6578512010bc0e4fc0752f4dab0984d37d58f1e111ae822dc368ccaa1caa6a",
+  "size": 16771336,
+  "sha256": "320acbb8fb11924e44084a9ec1b73ba39db8bf1d942748800b9a93c1d4a27dec",
   "notes": "v0.57.8：修「关掉应用后账号浏览器还留在后台」的问题。之前点关闭时应用没真正退出，账号浏览器（静默、无头、打开的窗口）全部残留；现在退出时会彻底清干净。设置成「关闭时缩小到任务栏」的不受影响。",
-  "pub_date": "2026-12-17T08:57:43Z"
+  "pub_date": "2026-12-17T09:09:22Z"
 }
